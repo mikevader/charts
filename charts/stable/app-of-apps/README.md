@@ -1,6 +1,6 @@
 # app-of-apps
 
-![Version: 1.0.0](https://img.shields.io/badge/Version-1.0.0-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square)
+![Version: 1.0.1](https://img.shields.io/badge/Version-1.0.1-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square)
 
 Argo CD app-of-apps chart that renders AppProjects, guarded Namespaces and Applications per app group
 
@@ -117,11 +117,11 @@ The parent Applications that deploy each group are rendered by the
 
 ## Changelog
 
-### Version 1.0.0
+### Version 1.0.1
 
-#### Added
+#### Fixed
 
-- Initial version, extracted from the apps-root-config `applications` chart of k3s-cluster-infra-apps
+- `automatedPrune: false` and `selfHeal: false` were rendered as `true`; they now switch prune / self-heal off
 
 ### Older versions
 
