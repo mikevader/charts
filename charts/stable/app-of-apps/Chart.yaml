@@ -1,7 +1,7 @@
 ---
 apiVersion: v2
 name: app-of-apps
-version: 1.0.0
+version: 1.0.1
 description: Argo CD app-of-apps chart that renders AppProjects, guarded Namespaces and Applications per app group
 type: application
 keywords:
@@ -18,5 +18,5 @@ icon: https://raw.githubusercontent.com/argoproj/argo-cd/master/docs/assets/argo
 
 annotations:
   artifacthub.io/changes: |-
-    - kind: added
-      description: Initial version, extracted from the apps-root-config `applications` chart of k3s-cluster-infra-apps
+    - kind: fixed
+      description: "`automatedPrune: false` and `selfHeal: false` were rendered as `true`; they now switch prune / self-heal off"
