@@ -1504,6 +1504,31 @@ entries:
   app-of-apps:
   - annotations:
       artifacthub.io/changes: |-
+        - kind: fixed
+          description: "`automatedPrune: false` and `selfHeal: false` were rendered as `true`; they now switch prune / self-heal off"
+    apiVersion: v2
+    created: "2026-11-29T13:33:53.322817775Z"
+    description: Argo CD app-of-apps chart that renders AppProjects, guarded Namespaces
+      and Applications per app group
+    digest: 1db84893e419a2376e719716a76dfabc6cf90ea264577052059ce5e9d66accd6
+    home: https://github.com/mikevader/charts/tree/master/charts/stable/app-of-apps
+    icon: https://raw.githubusercontent.com/argoproj/argo-cd/master/docs/assets/argo.png
+    keywords:
+    - argocd
+    - gitops
+    - app-of-apps
+    maintainers:
+    - email: mikevader@users.noreply.github.com
+      name: mikevader
+    name: app-of-apps
+    sources:
+    - https://github.com/mikevader/k3s-cluster-infra-apps/tree/master/apps-root-config
+    type: application
+    urls:
+    - https://github.com/mikevader/charts/releases/download/app-of-apps-1.0.1/app-of-apps-1.0.1.tgz
+    version: 1.0.1
+  - annotations:
+      artifacthub.io/changes: |-
         - kind: added
           description: Initial version, extracted from the apps-root-config `applications` chart of k3s-cluster-infra-apps
     apiVersion: v2
@@ -34985,4 +35010,4 @@ entries:
     urls:
     - https://github.com/mikevader/charts/releases/download/youtubedl-material-4.4.2/youtubedl-material-4.4.2.tgz
     version: 4.4.2
-generated: "2026-11-28T12:49:44.487067345Z"
+generated: "2026-11-29T13:33:53.32567276Z"
