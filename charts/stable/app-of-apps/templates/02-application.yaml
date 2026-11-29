@@ -7,8 +7,9 @@
 {{- $source := default false .source }}
 {{- $disableAutoSync := default false .disableAutoSync }}
 {{- $enableHelmKustomize := default false .enableHelmKustomize }}
-{{- $automatedPrune := default true .automatedPrune }}
-{{- $selfHeal := default true .selfHeal }}
+{{- /* hasKey, not `default`: `default` would turn an explicit false into true */ -}}
+{{- $automatedPrune := ternary .automatedPrune true (hasKey $value "automatedPrune") }}
+{{- $selfHeal := ternary .selfHeal true (hasKey $value "selfHeal") }}
 {{- $helmServerSideApply := default false .helmServerSideApply }}
 {{- $ignoreDifferences := default false .ignoreDifferences }}
 {{- $serverSideDiff := default false .serverSideDiff }}
@@ -63,8 +64,8 @@ spec:
       - ServerSideApply=true
 {{- end }}
     automated:
-      prune: {{ default true $automatedPrune }}
-      selfHeal: {{ default true $selfHeal }}
+      prune: {{ $automatedPrune }}
+      selfHeal: {{ $selfHeal }}
 {{- end }}
 {{- end }}
 {{ end }}
