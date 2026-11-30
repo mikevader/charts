@@ -1,6 +1,6 @@
 # home-assistant
 
-![Version: 26.0.1](https://img.shields.io/badge/Version-26.0.1-informational?style=flat-square) ![AppVersion: 2026.11.3](https://img.shields.io/badge/AppVersion-2026.11.3-informational?style=flat-square)
+![Version: 26.0.2](https://img.shields.io/badge/Version-26.0.2-informational?style=flat-square) ![AppVersion: 2026.11.3](https://img.shields.io/badge/AppVersion-2026.11.3-informational?style=flat-square)
 
 Home Assistant
 
@@ -21,7 +21,7 @@ Kubernetes: `>=1.16.0-0`
 | Repository | Name | Version |
 |------------|------|---------|
 | https://charts.bitnami.com/bitnami | influxdb | 6.6.16 |
-| https://charts.bitnami.com/bitnami | mariadb | 28.1.9 |
+| https://charts.bitnami.com/bitnami | mariadb | 28.1.10 |
 | https://charts.bitnami.com/bitnami | postgresql | 18.12.28 |
 | https://mikevader.github.io/charts | common | 4.10.0 |
 
@@ -176,11 +176,11 @@ endpoint in your Home-Assistant configuration. See the [official documentation](
 
 ## Changelog
 
-### Version 26.0.1
+### Version 26.0.2
 
 #### Changed
 
-- Upgraded `postgresql` chart dependency to version 18.12.28
+- Upgraded `mariadb` chart dependency to version 28.1.10
 
 ### Older versions
 
