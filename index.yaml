@@ -10927,6 +10927,34 @@ entries:
         - kind: added
           description: Added ci values for chart linting.
     apiVersion: v2
+    appVersion: 14.371.0
+    created: "2026-11-30T06:02:46.049748702Z"
+    dependencies:
+    - name: common
+      repository: https://mikevader.github.io/charts
+      version: 4.10.0
+    description: An easy-to-deploy Dockerized Foundry Virtual Tabletop server
+    digest: 4c9ca666f2f8a6fc4235a0b019e95cd0fac60730b292e26620c08cbf34aa14ac
+    home: https://github.com/felddy/foundryvtt-docker
+    icon: https://raw.githubusercontent.com/felddy/foundryvtt-docker/develop/assets/logo.png
+    keywords:
+    - foundryvtt
+    kubeVersion: '>=1.16.0-0'
+    maintainers:
+    - email: mikevader@users.noreply.github.com
+      name: mikevader
+    name: foundryvtt
+    sources:
+    - https://github.com/felddy/foundryvtt-docker
+    type: application
+    urls:
+    - https://github.com/mikevader/charts/releases/download/foundryvtt-4.1.0/foundryvtt-4.1.0.tgz
+    version: 4.1.0
+  - annotations:
+      artifacthub.io/changes: |-
+        - kind: added
+          description: Added ci values for chart linting.
+    apiVersion: v2
     appVersion: 14.370.1
     created: "2026-11-25T15:07:56.032860531Z"
     dependencies:
@@ -35010,4 +35038,4 @@ entries:
     urls:
     - https://github.com/mikevader/charts/releases/download/youtubedl-material-4.4.2/youtubedl-material-4.4.2.tgz
     version: 4.4.2
-generated: "2026-11-29T13:33:53.32567276Z"
+generated: "2026-11-30T06:02:46.051483491Z"
