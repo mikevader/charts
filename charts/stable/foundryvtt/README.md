@@ -1,6 +1,6 @@
 # foundryvtt
 
-![Version: 4.0.1](https://img.shields.io/badge/Version-4.0.1-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: 14.370.1](https://img.shields.io/badge/AppVersion-14.370.1-informational?style=flat-square)
+![Version: 4.1.0](https://img.shields.io/badge/Version-4.1.0-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: 14.371.0](https://img.shields.io/badge/AppVersion-14.371.0-informational?style=flat-square)
 
 An easy-to-deploy Dockerized Foundry Virtual Tabletop server
 
@@ -105,7 +105,7 @@ Chart 4.x ships felddy/foundryvtt v14 (previously v12).
 
 ## Changelog
 
-### Version 4.0.1
+### Version 4.1.0
 
 #### Added
 
