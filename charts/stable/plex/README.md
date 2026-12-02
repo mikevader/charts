@@ -1,6 +1,6 @@
 # plex
 
-![Version: 6.9.1](https://img.shields.io/badge/Version-6.9.1-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: v1.43.5.11079-b3b13e506](https://img.shields.io/badge/AppVersion-v1.43.5.11079--b3b13e506-informational?style=flat-square)
+![Version: 6.9.2](https://img.shields.io/badge/Version-6.9.2-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: v1.43.6.11212-fa660d0cd](https://img.shields.io/badge/AppVersion-v1.43.6.11212--fa660d0cd-informational?style=flat-square)
 
 Plex Media Server
 
@@ -90,7 +90,7 @@ N/A
 
 ## Changelog
 
-### Version 6.9.1
+### Version 6.9.2
 
 #### Changed
 
