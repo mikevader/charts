@@ -1,6 +1,6 @@
 # home-assistant
 
-![Version: 26.0.2](https://img.shields.io/badge/Version-26.0.2-informational?style=flat-square) ![AppVersion: 2026.11.3](https://img.shields.io/badge/AppVersion-2026.11.3-informational?style=flat-square)
+![Version: 26.1.0](https://img.shields.io/badge/Version-26.1.0-informational?style=flat-square) ![AppVersion: 2026.12.0](https://img.shields.io/badge/AppVersion-2026.12.0-informational?style=flat-square)
 
 Home Assistant
 
@@ -176,7 +176,7 @@ endpoint in your Home-Assistant configuration. See the [official documentation](
 
 ## Changelog
 
-### Version 26.0.2
+### Version 26.1.0
 
 #### Changed
 
