@@ -40,4 +40,6 @@ appVersion: 2026.12.0
 annotations:
   artifacthub.io/changes: |-
     - kind: changed
-      description: Upgraded `mariadb` chart dependency to version 28.1.10
+      description: Upgraded `postgresql` chart dependency to version 18.12.32
+    - kind: changed
+      description: Upgraded `mariadb` chart dependency to version 28.1.11
