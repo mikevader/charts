@@ -1,6 +1,6 @@
 # uptime-kuma
 
-![Version: 1.9.3](https://img.shields.io/badge/Version-1.9.3-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: 2.5.12](https://img.shields.io/badge/AppVersion-2.5.12-informational?style=flat-square)
+![Version: 1.9.4](https://img.shields.io/badge/Version-1.9.4-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: 2.5.13](https://img.shields.io/badge/AppVersion-2.5.13-informational?style=flat-square)
 
 A fancy self-hosted monitoring tool for your websites and applications
 
@@ -86,7 +86,7 @@ N/A
 
 ## Changelog
 
-### Version 1.9.3
+### Version 1.9.4
 
 #### Changed
 
