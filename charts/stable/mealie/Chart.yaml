@@ -1,7 +1,7 @@
 ---
 apiVersion: v2
 name: mealie
-version: 1.0.0
+version: 1.1.0
 kubeVersion: ">=1.30.0-0"
 description: Mealie is a self hosted recipe manager and meal planner with a RestAPI backend and a reactive frontend application built in Vue for a pleasant user experience for the whole family.
 type: application
@@ -20,7 +20,7 @@ maintainers:
     email: mikevader@users.noreply.github.com
 
 # renovate: image=ghcr.io/mealie-recipes/mealie
-appVersion: v3.31.0
+appVersion: v3.32.0
 
 annotations:
   artifacthub.io/changes: |-
