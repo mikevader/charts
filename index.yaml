@@ -1648,6 +1648,30 @@ entries:
         - kind: changed
           description: update gluetun
     apiVersion: v2
+    created: "2026-12-10T20:30:37.576309214Z"
+    description: Function library for mikevader charts
+    digest: f3b9d4a2d3c87e4b503cc14278a58798f606b153c38758f0c82e5fc76efb5a30
+    home: https://github.com/mikevader/charts/tree/master/charts/library/common
+    keywords:
+    - common
+    kubeVersion: '>=1.16.0-0'
+    maintainers:
+    - email: mikevader@users.noreply.github.com
+      name: mikevader
+    name: common
+    type: library
+    urls:
+    - https://github.com/mikevader/charts/releases/download/common-4.13.0/common-4.13.0.tgz
+    version: 4.13.0
+  - annotations:
+      artifacthub.io/changes: |-
+        - kind: added
+          description: add volume prune flags for argo cd
+        - kind: changed
+          description: update promtail
+        - kind: changed
+          description: update gluetun
+    apiVersion: v2
     created: "2026-11-24T09:44:21.137748338Z"
     description: Function library for mikevader charts
     digest: 434fd6d956648c14ac23b190de37daa9159d11d8185a002f94d27329be975975
@@ -10142,6 +10166,37 @@ entries:
     - https://github.com/mikevader/charts/releases/download/flaresolverr-1.0.0/flaresolverr-1.0.0.tgz
     version: 1.0.0
   flood:
+  - annotations:
+      artifacthub.io/changes: |-
+        - kind: changed
+          description: Upgraded `common` chart dependency to version 4.10.0
+    apiVersion: v2
+    appVersion: 4.16.5
+    created: "2026-12-10T20:30:37.78934899Z"
+    dependencies:
+    - name: common
+      repository: https://mikevader.github.io/charts
+      version: 4.10.0
+    description: Flood is a monitoring service for various torrent clients
+    digest: 40a8e35fca652ebc124a426b7d1533cbaeb5d95127a3e2da1ab457ea07ecbafc
+    home: https://github.com/mikevader/charts/tree/master/charts/stable/flood
+    icon: https://raw.githubusercontent.com/jesec/flood/master/flood.svg
+    keywords:
+    - flood
+    - rtorrent
+    - qbittorrent
+    - transmission
+    kubeVersion: '>=1.16.0-0'
+    maintainers:
+    - email: mikevader@users.noreply.github.com
+      name: mikevader
+    name: flood
+    sources:
+    - https://github.com/jesec/flood
+    - https://hub.docker.com/r/jesec/flood
+    urls:
+    - https://github.com/mikevader/charts/releases/download/flood-6.8.3/flood-6.8.3.tgz
+    version: 6.8.3
   - annotations:
       artifacthub.io/changes: |-
         - kind: changed
@@ -25554,6 +25609,37 @@ entries:
           description: Upgraded `common` chart dependency to version 4.10.0
     apiVersion: v2
     appVersion: 1.0.5.2
+    created: "2026-12-10T20:30:37.998794937Z"
+    dependencies:
+    - name: common
+      repository: https://mikevader.github.io/charts
+      version: 4.10.0
+    description: Recipes is a Django application to manage, tag and search recipes
+      using either built in models or external storage providers hosting PDF's, Images
+      or other files.
+    digest: ce8a7b589a92615fec2419f96e5470824dfb75c88e46bab4717078ef24d7827c
+    home: https://github.com/mikevader/charts/tree/master/charts/stable/recipes
+    icon: https://raw.githubusercontent.com/vabene1111/recipes/develop/docs/logo_color.svg
+    keywords:
+    - recipes
+    - cooking
+    kubeVersion: '>=1.16.0-0'
+    maintainers:
+    - email: mikevader@users.noreply.github.com
+      name: mikevader
+    name: recipes
+    sources:
+    - https://github.com/vabene1111/recipes
+    - https://hub.docker.com/r/vabene1111/recipes
+    urls:
+    - https://github.com/mikevader/charts/releases/download/recipes-6.9.3/recipes-6.9.3.tgz
+    version: 6.9.3
+  - annotations:
+      artifacthub.io/changes: |-
+        - kind: changed
+          description: Upgraded `common` chart dependency to version 4.10.0
+    apiVersion: v2
+    appVersion: 1.0.5.2
     created: "2026-11-24T23:00:32.307067391Z"
     dependencies:
     - name: common
@@ -35440,4 +35526,4 @@ entries:
     urls:
     - https://github.com/mikevader/charts/releases/download/youtubedl-material-4.4.2/youtubedl-material-4.4.2.tgz
     version: 4.4.2
-generated: "2026-12-10T20:29:29.878793557Z"
+generated: "2026-12-10T20:30:38.00084473Z"
