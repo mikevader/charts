@@ -15,8 +15,6 @@ maintainers:
 annotations:
   artifacthub.io/changes: |-
     - kind: added
-      description: add volume prune flags for argo cd
+      description: add persistence onRemoval (delete, confirm, preserve) for Argo CD prune and delete, default confirm
     - kind: changed
-      description: update promtail
-    - kind: changed
-      description: update gluetun
+      description: retain now also sets Prune=false for Argo CD
